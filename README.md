@@ -2,12 +2,6 @@
 
 Python implementation of **"Multiple Imputation and Reliable Structure Learning for Incomplete Multi-View Unsupervised Feature Selection"**, IEEE Transactions on Circuits and Systems for Video Technology, 2026.
 
-MIRSL has two stages:
-
-1. **Multiple imputation (Algorithm 1).** Missing views are filled by ridge regression on the concatenated views. The process is repeated `R` times with independent seeds and the results are averaged.
-2. **Reliable structure learning (Algorithm 2).** View-specific feature selection matrices `W^(v)` are learned together with a shared representation `F`. Self-paced sample selection, Hessian regularization, and a low-rank tensor over co-association matrices make this stage robust to imputation errors.
-
-Features are ranked by the row ℓ2-norms of `{W^(v)}` and the top-ranked ones are kept.
 
 ## Requirements
 
